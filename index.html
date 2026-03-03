@@ -1,0 +1,148 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio - KOLLU ASHOK KUMAR</title>
+  <meta name="description" content="Portfolio website of Kollu Ashok Kumar - Computer Science graduate." />
+  <meta name="theme-color" content="#0b1021" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#home">KOLLU ASHOK KUMAR</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="ASHOK_KUMAR_D-1.pdf" download>Download CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-inner reveal">
+          <p class="eyebrow">Computer Science Graduate</p>
+          <h1 class="hero-title">Building useful products with clean code, data insights, and cloud basics.</h1>
+          <p class="lead">I am an entry-level developer from Vizianagaram, focused on practical web solutions and analytics-driven problem solving.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#projects">See Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="profile-ring tilt">
+            <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Kollu Ashok Kumar" />
+          </div>
+          <article class="hero-card tilt">
+            <p class="hero-card-title">Core Skills</p>
+            <ul>
+              <li>Python, C, Java (Basic)</li>
+              <li>HTML, CSS, JavaScript</li>
+              <li>Pandas, NumPy, Scikit-learn</li>
+              <li>SQL and PHP</li>
+              <li>Microsoft Azure Fundamentals</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container reveal">
+      <h2>About</h2>
+      <p id="bio">Motivated Computer Science graduate seeking an entry-level position to apply programming, data analytics, and cloud fundamentals. Eager to contribute to real-world projects while continuously improving technical and problem-solving skills.</p>
+      <ul class="skills"></ul>
+      <div class="skill-visual tilt">
+        <canvas id="skillsChart" width="460" height="280"></canvas>
+      </div>
+    </section>
+
+    <section id="education" class="education container reveal">
+      <h2>Education</h2>
+      <div class="edu-grid">
+        <article class="card tilt">
+          <h3>B.Sc. Computer Science</h3>
+          <p>Aditya Degree College, Vizianagaram</p>
+          <p>2023 - 2026 | CGPA: 8.3</p>
+        </article>
+        <article class="card tilt">
+          <h3>Intermediate (MPC)</h3>
+          <p>Sree Sai Siddartha Junior College</p>
+          <p>2021 - 2023 | Marks: 867/1000</p>
+        </article>
+        <article class="card tilt">
+          <h3>SSC</h3>
+          <p>Z.P.H School, Gangachollapenta</p>
+          <p>2020 - 2021 | Marks: 587/600</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container reveal">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card tilt">
+          <h3>Azure Cloud Architecture (Short Term)</h3>
+          <p>Gained hands-on knowledge of Azure cloud services and architecture components through practical exercises.</p>
+        </article>
+        <article class="card tilt">
+          <h3>Transaction Fraud Detection (Long Term)</h3>
+          <p>Developed a model to identify fraudulent transactions using data analysis and machine learning fundamentals.</p>
+        </article>
+        <article class="card tilt">
+          <h3>Market Research and Trend Analysis</h3>
+          <p>Performed data cleaning, analysis, and visualization to identify market trends and support data-driven decisions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container reveal">
+      <h2>Contact</h2>
+      <p>If you would like to collaborate, reach me here:</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:ashokumar19112005@gmail.com">ashokumar19112005@gmail.com</a></li>
+        <li>Phone: <a href="tel:+917032882165">+91 7032882165</a></li>
+        <li>Location: Vizianagaram, Andhra Pradesh, India</li>
+      </ul>
+
+      <form id="contactForm" action="https://formsubmit.co/ashokumar19112005@gmail.com" method="POST" target="_blank">
+        <input type="hidden" name="_subject" value="New Portfolio Contact Message" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" id="replyToField" name="_replyto" value="" />
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp-field" />
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" required />
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Email</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> KOLLU ASHOK KUMAR</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

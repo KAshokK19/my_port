@@ -1,0 +1,59 @@
+                                                       
+ 
+ KOLLU ASHOK KUMAR 
+ ashokumar19112005@gmail.com | +91-7032882165 
+ Vizianagaram, Andhra Pradesh, India 
+ 
+Objective 
+ 
+Motivated Computer Science graduate seeking an entry-level position to apply programming, data 
+analytics, and cloud fundamentals. Eager to contribute to real-world projects while enhancing 
+technical and problem-solving skills and continuous learning and professional growth. 
+ 
+Technical Skills 
+• Programming Languages: Python, C, Java (Basic) 
+• Web Technologies: HTML, CSS 
+• Data Analytics & ML: Pandas,  NumPy,  Matplotlib,  Scikit-learn,  Jupyter Notebook, Data 
+Analysis, Data Cleaning, Exploratory Data Analysis 
+• Cloud Basics: Microsoft Azure (Cloud Architecture Fundamentals) 
+• Database & Backend: SQL and PHP 
+• MS word,Excel 
+ 
+Behavioral Skills 
+• Adaptability | Time Management 
+• Patience | Team collaboration 
+ 
+Education 
+ 
+• B.Sc. Computer Science | Aditya Degree College, Vizianagaram | 2023–2026 | CGPA: 8.3 
+• Intermediate (MPC) | Sree Sai Siddartha Junior College | 2021–2023 | Marks: 867/1000 
+• SSC | Z.P.H School, Gangachollapenta | 2020–2021 | Marks: 587/600 
+Certifications 
+ 
+• Microsoft Azure – Cloud Solutions  from Tencon Infra 
+• Certified in AI and ML from U-Learn 
+• Certified in C and Python Programming 
+• Programming Essentials in Python – Cisco Networking Academy 
+• English Communication Skills – Pearson Mepro 
+ 
+Projects and Internship 
+ 
+Azure Cloud Architecture (Shor term) 
+  
+• Gained hands-on knowledge of Azure cloud services and architecture components 
+ 
+Transaction Fraud Detection (long term) 
+ 
+• Developed a model to identify fraudulent transactions using data analytics 
+ 
+Market Research and Trend Analysis 
+ 
+• Performed data cleaning, analysis, and visualization to identify market trends 
+• Visualized insights using charts and graphs to support data-driven decision-making 
+ 
+Hobbies 
+• Daily exercise  |  Learning new skills 
+• Traveling through nature | Reading Books 
+ 
+ Languages 
+• English | Telugu | Hindi 
